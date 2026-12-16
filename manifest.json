@@ -1,0 +1,27 @@
+{
+  "name": "バスザセキ｜バスの座席を酔い・となり・配慮から",
+  "short_name": "バスザセキ",
+  "description": "バス：号車の名前・列の数・1列の席（2＋2）・いちばんうしろ（5人席かどうか）・補助席・先生／ガイド／看護の席（その席には生徒を入れない）。生徒：組・番号・名前・性別・乗る号車（学級ごと、自動で分けるも可）・乗り物に酔いやすい・となりになり",
+  "id": "/bus-zaseki/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#f59e0b",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
